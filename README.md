@@ -8,21 +8,30 @@
 
 ## Tech Stack
 
-- **Frontend**: Next.js, React.js, Tailwind CSS / Material-UI
+- **Frontend**:  React.js, Tailwind CSS / Material-UI
 - **Authentication**: Clerk
 - **Database / API**: Prisma (or specify if using mock data or real DB)
 - **Deployment**: Vercel
 
 ## Live Demo
 
-Check out the deployed application: [Car Rental Web App](https://car-rental-bice-nu.vercel.app/)
+Check out the deployed application: [Car Rental Web App]
+(https://car-rental-bice-nu.vercel.app/)
 
-## Screenshots
 
-*(Add some screenshots of your app here for visual appeal)*
 
 ## Installation & Setup
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/yourusername/car-rental-app.git
+   https://github.com/kharoojn274/CarRental.git
+
+2. Install dependencies:
+  
+   npm install
+   
+3. Run the development server:
+ ```bash
+npm run dev
+
+   
