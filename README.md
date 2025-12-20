@@ -15,7 +15,7 @@
 
 ## Live Demo
 
-Check out the deployed application: [Car Rental Web App]
+Check out the deployed application: 
 (https://car-rental-bice-nu.vercel.app/)
 
 
